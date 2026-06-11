@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "PLC Monitor",
+    "slug": "plc-monitor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0A0A1A"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A1A"
+      },
+      "permissions": ["android.permission.INTERNET"]
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
